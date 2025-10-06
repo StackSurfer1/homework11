@@ -1,0 +1,33 @@
+.how-i-work {
+  padding: 100px 0;
+
+  &_title {
+    color: $black;
+    margin-bottom: 50px;
+  }
+
+  &_description {
+    color: $grey-dark;
+    margin-inline: auto;
+  }
+}
+
+.how-img {
+  position: relative;
+
+  img.preview {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .video img.play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+  }
+}

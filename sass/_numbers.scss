@@ -1,0 +1,47 @@
+.numbers {
+  padding: 100px 0;
+  background-color: $primary-color;
+
+  &_container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  &_number-card {
+    margin: 0 22px;
+
+    &:first-child { margin-right: 22px; }
+    &:last-child { margin-right: 0; }
+  }
+}
+
+.number-card {
+  display: flex;
+  align-items: center;
+
+  &_image {
+    width: 50px;
+    height: auto;
+    margin-right: 20px;
+  }
+
+  &_info {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &_amount {
+    font-size: 1.3125rem;
+    font-weight: 500;
+    line-height: 1;
+    color: $white;
+  }
+
+  &_name {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 164%;
+    color: $white;
+  }
+}

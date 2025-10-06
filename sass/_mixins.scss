@@ -1,0 +1,15 @@
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin button-style($bg, $color) {
+  border: none;
+  cursor: pointer;
+  background-color: $bg;
+  color: $color;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+

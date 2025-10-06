@@ -1,0 +1,544 @@
+:root {
+    --primary-color: #34547a;
+    --grey-light: #eeeff1;
+    --grey-dark: #727272;
+    --white: #ffffff;
+    --black: #000000;
+    --font-size: 16px;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    font-weight: 400;
+    font-style: normal;
+    src: url('./fonts/Roboto-Regular.ttf') format(truetype);
+}
+
+@font-face {
+    font-family: 'Roboto';
+    font-weight: 500;
+    font-style: normal;
+    src: url('./fonts/Roboto-Regular.ttf') format(truetype);
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: var(--font-size); 
+    font-family: "Roboto", sans-serif;
+}
+
+h1, h2, h3 {
+    font-weight: 500;
+}
+
+h1 {
+    font-size: 3rem;
+    line-height: 164%;
+}
+
+h2 {
+    font-size: 2rem;
+    line-height: 164%
+}
+
+h3 {
+    font-size: 1.3125rem;
+}
+
+p {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 164%;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: #34547a;
+}
+
+ul {
+    list-style: none;
+    line-height: 164%;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+}
+
+.container1 {
+    max-width: 1120px;
+    margin-inline: auto;
+}
+
+.description {
+    width: 540px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.header {
+    padding: 79px 0 141px 0;
+    background-color: var(--grey-light);
+}
+
+.header_title {
+    margin-top: 140px;
+    margin-bottom: 30px;
+    color: var(--black);
+}
+
+.header_description {
+    color: var(--grey-dark);
+}
+
+.header_btn {
+    width: 225px;
+    height: 65px;
+    background-color: var(--primary-color);
+    font-size: 1rem;
+    color: var(--white);
+    text-transform: uppercase;
+    margin-top: 50px;
+    letter-spacing: 2px;
+}
+
+/* Menu navigation */
+
+.navigation {
+    text-transform: uppercase;
+}
+
+.navigation_list {
+    display: flex;
+}
+
+.navigation_item--active .navigation_link {
+    color: var(--primary-color);
+}
+
+.navigation_item:first-child {
+    padding-right: 24px;
+}
+
+.navigation_item ~ .navigation_item {
+    padding: 0 24px;
+}
+
+.navigation_link {
+    color: var(--black);
+    letter-spacing: 2px;
+}
+
+/* about */
+
+.about-me {
+    padding: 112px 0 100px 0;
+}
+
+.about-me_title {
+    color: var(--black);
+    margin-bottom: 50px;
+}
+
+.about-me_description {
+    color: var(--grey-dark);
+    margin-inline: auto;
+}
+
+/* Card */
+
+.numbers {
+    padding: 100px 0 100px 0;
+    background-color: var(--primary-color);
+}
+
+.numbers_container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.numbers_number-card:first-child {
+    margin-right: 22px;
+}
+
+
+.numbers_number-card ~ .numbers_number-card {
+    margin: 0 22px;
+}
+
+.numbers_number-card:last-child {
+    margin-right: 0;
+}
+
+.number-card {
+    display: flex;
+    align-items: center;
+}
+
+.number-card_info {
+    display: flex;
+    flex-direction: column;
+}
+
+.number-card_image {
+    width: 50px;
+    height: auto;
+    margin-right: 20px;
+}
+
+.number-card_amount {
+    font-size: 1.3125rem;
+    font-weight: 500; 
+    line-height: 1;
+    color: var(--white);
+}
+
+.number-card_name {
+    font-size: 1rem;
+    font-weight: 400; 
+    line-height: 164%;
+    color: var(--white);
+}
+
+/* How I Work */
+
+.how-i-work {
+    padding: 100px 0 100px 0;
+}
+
+.text-cente {
+    text-align: center;
+}
+
+.descriptio {
+    width: 540px;
+}
+
+.how-i-work_title {
+    color: var(--black);
+    margin-bottom: 50px;
+}
+
+.how-i-work_description {
+    color: var(--grey-dark);
+    margin-inline: auto;
+}
+
+/* Photo center */ 
+
+.img-it-photo {
+    max-width: 100%;
+    height: auto;
+    margin-top: -57px;    
+}
+
+.text-cent {
+    text-align: center;
+}
+
+.how-img {
+    position: relative;
+    display: contents;
+}
+
+.how-img img.preview {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.video {
+    position: relative;
+}
+
+.video img.play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+    margin: 0;
+    margin-top: -20px;
+}
+
+footer {
+    width: 100%;
+    height: 151px;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+footer h3, footer p {
+    text-align: center; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+footer p {
+    margin-top: 5px;
+    font-size: 13px;
+    margin-left: 25px;
+}
+
+/* ==================== Адаптив для мобильной версии 375px ==================== */
+@media screen and (max-width: 767px) {
+
+    /* Контейнер */
+    .container1 {
+        padding: 0 10px;
+        max-width: 100%;
+    }
+
+    /* Меню в ряд */
+    .navigation_list {
+        display: flex;
+        flex-wrap: nowrap; /* одна линия */
+        justify-content: space-between; /* равномерно по ширине */
+        gap: 4px; /* маленький интервал */
+    }
+
+    .navigation_item {
+        flex: 1 1 auto;
+        text-align: center;
+        min-width: 50px;
+    }
+
+    .navigation_link {
+        font-size: 9px;        /* меньше шрифт */
+        padding: 2px 3px;      /* меньше padding */
+        letter-spacing: 0.2px;
+        white-space: nowrap;
+        display: block;
+    }
+
+    /* Header */
+    .header {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start; /* заголовок слева */
+        padding: 20px 10px;
+    }
+
+    .header_title {
+        font-size: 20px;
+        line-height: 1.3;
+        margin: 0 0 10px 0;
+        margin-top: 50px;
+    }
+
+    .header_description {
+        font-size: 12px;
+        line-height: 1.4;
+        width: 100%;
+        margin: 0 0 10px 0;
+        margin-top: 50px;
+    }
+
+    .header_btn {
+        width: 120px;
+        height: 35px;
+        font-size: 0.75rem;
+        display: block;
+        margin-left: -5px; /* кнопка справа */
+    }
+
+    /* About Me */
+    .about-me_title, .how-i-work_title {
+        font-size: 16px;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .about-me_description, .how-i-work_description {
+        font-size: 12px;
+        width: 100%;
+        margin: 0 auto 15px auto;
+        text-align: center;
+    }
+
+    /* Контейнер карточек */
+    .numbers_container {
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: row;   
+        justify-content: center; 
+        margin-left: -30px;     
+        gap: 12px;                
+        padding: 0 10px;
+    }
+
+   
+
+    /* Текст внутри карточки */
+    .number-card_amount {
+        font-size: 1rem; 
+    }
+
+   .numbers_number-card:nth-child(6) {
+    display: none;
+   }
+   
+   .numbers_number-card:nth-child(5) {
+    display: none;
+   }
+
+   .numbers_number-card:nth-child(4) {
+    display: none;
+   }
+
+   .numbers_number-card:nth-child(3) {
+    display: none;
+   }
+
+    /* Фото */
+    .img-it-photo {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 10px auto;
+    }
+
+    /* Кнопка play по центру фото */
+    .video {
+        position: relative;
+        text-align: center;
+    }
+
+    .video img.play {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 40px;
+        height: 40px;
+        margin-top: 5px;
+    }
+
+    /* Футер текст */
+    footer {
+        width: 100%;
+        display: flex;
+        text-align: center;
+        align-items: flex-start;
+        padding: 10px;
+        background-color: var(--primary-color);
+        color: var(--white);
+    }
+
+    footer h3 {
+        font-size: 1rem;
+        margin: 0;
+        margin-left: -35px;
+    }
+
+    footer p {
+        font-size: 0,75rem;
+        margin-top: 5px;
+        margin-left: 3px;
+    }
+
+
+    /* Предотвращаем горизонтальный скролл */
+    body, html {
+        overflow-x: hidden;
+    }
+}
+
+/* Планшет */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    /* меню */
+    .navigation_list {
+        justify-content: center;
+        gap: 15px;   /* промежутки поменьше */
+    }
+
+    .navigation_link {
+        font-size: 0.9rem; /* чуть меньше шрифт меню */
+    }
+
+    /* заголовки */
+    .header_title {
+        font-size: 2rem;
+        text-align: center;
+        margin-left: -30px;
+    }
+
+    .header_description {
+        font-size: 0.9rem;
+        text-align: center;
+        margin-inline: auto;
+    }
+
+    .header_btn {
+        width: 180px;
+        height: 55px;
+        font-size: 0.8rem; 
+        margin-top: 100px;
+        margin-left: 80px;
+    }
+
+    /* карточки */
+    .numbers_container {
+        flex-wrap: nowrap;
+        justify-content: center;
+        gap: 20px;
+        margin-left: -45px;
+    }
+
+    .numbers_number-card:nth-child(6) {
+    display: none;
+   }
+   
+   .numbers_number-card:nth-child(5) {
+    display: none;
+   }
+
+    .number-card_image {
+        width: 40px;
+        margin-right: 10px;
+    }
+
+    .number-card_amount {
+        font-size: 1rem;
+    }
+
+    .number-card_name {
+        font-size: 0.85rem;
+    }
+
+    /* видео + кнопка */
+    .img-it-photo {
+        width: 100%;
+        height: auto;
+    }
+
+    .video img.play {
+        width: 80px;
+        height: 80px;
+        margin-top: 0;  /* убираем сдвиг вниз */
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+}

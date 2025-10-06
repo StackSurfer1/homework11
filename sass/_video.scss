@@ -1,0 +1,15 @@
+/* Кнопка play по центру фото */
+    .video {
+        position: relative;
+        text-align: center;
+    }
+
+    .video img.play {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 40px;
+        height: 40px;
+        margin-top: 5px;
+    }
